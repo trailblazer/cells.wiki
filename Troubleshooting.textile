@@ -11,3 +11,9 @@ h2. Symptom: Mongrel dies on startup with the error: "/Library/Ruby/Gems/1.8/gem
 
 h2. Symptom: Mongrel dies on startup with the error: "/vendor/plugins/cells/init.rb:42:in `evaluate_init_rb': undefined method `engines_available?' for Cell:Module (NoMethodError)"
 # In environment.rb, ensure the line: "require File.join(File.dirname(__FILE__), '../vendor/plugins/cells/boot')" is ABOVE the Rails::Initializer line.
+
+h2. Can I prepend a view path for cells like with Rails' prepend_view_path?*
+
+Sure! You only have to do this:
+
+@Cell::Base.view_paths.unshift("/Path/to/whatever")@
