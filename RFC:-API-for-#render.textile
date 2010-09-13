@@ -21,5 +21,6 @@ Should be somehow similar to Rails' format like "mouse_trap/cheese". Should we d
 * <code>:collection</code> Renders the view for every element in the collection. Example: <code>render :view => :hole, :collection => (1..9)</code> would render nine holes in the cheese.
 Do we need that?
 * <code>:nothing</code>
+* <code>:text</code> Exposes the same behaviour as returning a string in the state method.
 
 h2. View inheritance
