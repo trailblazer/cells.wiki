@@ -3,3 +3,9 @@ Welcome to the cells wiki!
 [[Troubleshooting]]
 
 For a how-to on using your own fork of Cells in your Rails project, see "here":http://wiki.github.com/apotonick/apotomo/using-your-own-fork-of-cells-and-apotomo-in-your-rails-project
+
+*Q. Can I prepend a view path for cells like with Rails' prepend_view_path?*
+
+A. Sure! You only have to do this:
+
+@Cell::Base.view_paths.unshift("/Path/to/whatever")@
