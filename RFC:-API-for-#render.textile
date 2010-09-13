@@ -9,6 +9,7 @@ h2. Design principles
 h2. Options
 * <code>:view</code> Renders the specified view, where the template can access instance variable from the cell object. This may be used recursively, so that a rendered view <code>:cheese</code> can call <code>render :view => :hole</code> whereas both views can access the same cell instance of <code>MouseTrapCell</code>.
 Defaults to the name of the current state.
+Note that view inheritance will be applied if the view can't be found in the current cell directory.
 * <code>:locals</code> Makes the passed variables locally accessable in the view, not in recursively rendered views. Locals available in <code>:cheese</code> won't be accessable in <code>:hole</code>.
 * <code>:state</code> Will render the passed state by invoking #render_state.
 May be used with :cell.
@@ -19,3 +20,5 @@ Should be somehow similar to Rails' format like "mouse_trap/cheese". Should we d
 * <code>:layout</code>
 * <code>:collection</code> Renders the view for every element in the collection. Example: <code>render :view => :hole, :collection => (1..9)</code> would render nine holes in the cheese.
 Do we need that?
+
+h2. View inheritance
