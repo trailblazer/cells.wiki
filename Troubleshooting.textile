@@ -26,3 +26,21 @@ h3. ... prepend a view path for cells like with Rails' prepend_view_path?
 Add this to an initializer:
 
 @Cell::Base.view_paths.unshift("/Path/to/whatever")@
+
+
+h3. Ensure that autotest picks up changes to your cell files ?
+
+Add this to your autotest/discover.rb file
+
+<pre>
+Autotest.add_hook :initialize do |at|
+  at.add_mapping %r%^app/cells/(.*)\.rb$% do |_, m|
+    "test/cells/#{m[1]}_test.rb"
+  end
+  
+  at.add_mapping %r%^test/cells/(.*)_test\.rb$% do |filename, _|
+    filename
+  end
+end
+</pre>
+
