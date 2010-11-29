@@ -1,3 +1,5 @@
+h2. Devise Helpers in a cell (eg. current_user)
+
 To use your Devise Helpers, eg. current_user, user_signed_in?, etc, in your cells, just do
 
 <pre>
