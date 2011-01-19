@@ -25,7 +25,7 @@ h3. ... prepend a view path for cells like with Rails' prepend_view_path?
 
 Add this to an initializer:
 
-@Cell::Base.view_paths.unshift("/Path/to/whatever")@
+@Cell::Base.prepend_view_path("/Path/to/whatever")@
 
 
 h3. Ensure that autotest picks up changes to your cell files ?
