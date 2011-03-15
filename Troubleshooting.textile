@@ -1,8 +1,22 @@
 h2. General errors
 
-h3. When accessing a web page which uses a cells widget, you get the error: 'uninitialized constant FirstCell'.
+h3. I get the error: 'uninitialized constant ShoppingCartCell' when accessing a page with @render_cell@ call.
 
 Ensure you have put 'cells' under 'app' directory, and 'first_cell.rb' in: '/app/cells'
+
+
+h2. Rendering problems
+
+h3. I get `ActionView::Template::Error: Missing host to link to!` when using a @*_url@ helper.
+
+Include the @UrlFor@ module into your cell.
+
+<pre><code>
+class ShoppingCartCell < Cell::Base
+  include ActionController::UrlFor
+</code></pre>
+
+Using the @*_url@ helpers implies accessing the @request@ instance, which kinda breaks encapsulation. Cells doesn't support breaking things, that's why you have to include it manually.
 
 h2. Mongrel errors 
 
