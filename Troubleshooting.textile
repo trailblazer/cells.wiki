@@ -58,3 +58,21 @@ Autotest.add_hook :initialize do |at|
 end
 </pre>
 
+
+h3. ... use native helper methods in controller
+
+Use `include` with the following additional steps:
+
+<pre><code>
+    include ActionView::Helpers::AssetTagHelper
+
+    def star
+    image_tag("star-#{@rating}.png", alt:"#{@rating}-Star")
+    end
+
+    def controller
+      parent_controller
+    end
+
+    helper_method :star
+</code></pre>
