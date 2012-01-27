@@ -1,9 +1,9 @@
 Kaminari looks its patials in Rails view_paths, so to use it from Cells, you should do few additional steps:
 
-1. Run rails g kaminari:views default to generate copy of kaminari views inside your app
+1. Run `rails g kaminari:views default` to generate copy of kaminari views inside your app
 2. Override Kaminari::Helpers::Tag#to_s as shown here:
 
-<pre>
+<pre><code>
 module Kaminari
   module Helpers
     class Tag
@@ -13,6 +13,6 @@ module Kaminari
     end
   end
 end
-</pre>
+</code></pre>
 
 After that, Kaminari calls from Cell will render app/cells/../views/kaminari/* files, so you don't need to add the entire app/views folder to Cells view paths
