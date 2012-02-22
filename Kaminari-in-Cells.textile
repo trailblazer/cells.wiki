@@ -1,4 +1,4 @@
-Kaminari looks its patials in Rails view_paths, so to use it from Cells, you should do few additional steps:
+Kaminari looks its partials in Rails view_paths, so to use it from Cells, you should do few additional steps:
 
 1. Run `rails g kaminari:views default` to generate copy of kaminari views inside your app
 2. Override Kaminari::Helpers::Tag#to_s as shown here:
