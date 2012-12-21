@@ -76,3 +76,13 @@ Use `include` with the following additional steps:
 
     helper_method :star
 </code></pre>
+
+h3. You want to use helper inside other helper
+
+You need just include that helper inside helper where you want to user methods
+
+    module SidebarHelper
+      include PricesHelper
+    end
+
+Try to avoid it.
