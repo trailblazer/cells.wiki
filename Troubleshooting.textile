@@ -80,9 +80,9 @@ Use `include` with the following additional steps:
 h3. You want to use helper inside other helper
 
 You need just include that helper inside helper where you want to user methods
-
-    module SidebarHelper
-      include PricesHelper
-    end
-
+<pre><code>
+module SidebarHelper
+  include PricesHelper
+end
+</code></pre>
 Try to avoid it.
