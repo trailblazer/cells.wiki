@@ -3,5 +3,6 @@ Welcome to the cells wiki!
 [[Devise in Cells]]
 [[Kaminari in Cells]]
 [[Troubleshooting]]
+[[Intercepting parent controller rendering]]
 
 For a how-to on using your own fork of Cells in your Rails project, see "here":http://wiki.github.com/apotonick/apotomo/using-your-own-fork-of-cells-and-apotomo-in-your-rails-project
