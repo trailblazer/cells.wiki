@@ -28,3 +28,5 @@ end
 ```
 
 The trick is to call the parent controller's `render` method in a before filter, which prevents the main action from being rendered. To return the cell's own view the output of the cell's `render` method has to be passed as text output to the parent's render method.
+
+--EDIT apotonick: I find it a bit dangerous to call the controller's #render method from outside. The cell state could return a special value which is then used as a decider in the before_filter, where the actual rendering happens.
