@@ -4,5 +4,5 @@ Welcome to the cells wiki!
 [[Kaminari in Cells]]
 [[Troubleshooting]]
 [[Intercepting parent controller rendering]]
-
+"Cells on Hacker Notes":http://www.thehackernotes.com/apotonick/cells
 For a how-to on using your own fork of Cells in your Rails project, see "here":http://wiki.github.com/apotonick/apotomo/using-your-own-fork-of-cells-and-apotomo-in-your-rails-project
