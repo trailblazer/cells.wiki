@@ -6,7 +6,7 @@ In your controller:
 
 In your view:
 
-    render_cell(:some_cell, :some_state, :policy => policy)
+    render_cell(:some_cell, :some_state, :policy => @policy)
 
 In your cell:
 
