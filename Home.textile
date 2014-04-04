@@ -4,4 +4,4 @@ Welcome to the cells wiki!
 [[Kaminari in Cells]]
 [[Troubleshooting]]
 [[Intercepting parent controller rendering]]
-"Cells on Hacker Notes":http://www.thehackernotes.com/apotonick/cells
+[[TODO]]
