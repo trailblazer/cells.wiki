@@ -1,0 +1,1 @@
+* make passing the output buffer explicit: instead of `yield` do `block.call(output_buffer)` so we don't need to change the ob when block is called and we don't have any modal interface.
