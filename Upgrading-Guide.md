@@ -1,0 +1,40 @@
+# 3.x to 4.0
+
+* The old dialect `Cell::Base` and `Cell::Rails` got superceded by `Cell::ViewModel`. So, every cell should start like
+
+    ```ruby
+    class SongCell < Cell::ViewModel
+      def show
+        render
+      end
+    ´´´
+
+This also changes a few semantical things in your cell.
+
+* The helper `#render_cell` got replaced with `#cell`.
+
+    ```ruby
+    cell(:song, Song.find(1), genre: "Heavy Metal")
+    ```
+
+    The first argument is a model to present, then a hash with additional parameters can be passed. It will return the cell instance. In a view, this will automatically call `#to_s`, which internally invokes the `#show` method.
+
+* Often, people use one cell class with multiple public methods to render different views. If you don't want to render the `#show` method use `#call`.
+
+    ```ruby
+    cell(:song, Song.find(1)).call(:details)
+    ```
+
+    Of course, this assumes you have a method `#details`.
+
+    ```ruby
+    class SongCell < Cell::ViewModel
+      def details
+        render
+      end
+    ´´´
+
+* passing options to call
+* how to access options from cell
+
+* Caching, blocks
