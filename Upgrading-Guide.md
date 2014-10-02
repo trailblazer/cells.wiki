@@ -38,6 +38,8 @@ Of course, this assumes you have a method `#details`.
       end
     ´´´
 
+* template_engine
+* view_paths
 * passing options to call
 * how to access options from cell
 
