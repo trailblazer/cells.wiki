@@ -57,7 +57,7 @@ end
 You can still pass options to the method directly, this works as follows.
 
 ```ruby
-render_cell(:comment, @comment).call(:show, layout: :fancy)
+cell(:comment, @comment).call(:show, layout: :fancy)
 ```
 
 Your action method will then need to process those options.
@@ -69,7 +69,5 @@ end
 ```
 * template_engine
 * view_paths
-* passing options to call
-* how to access options from cell
 
 * Caching, blocks
