@@ -38,6 +38,22 @@ Of course, this assumes you have a method `#details`.
       end
     ´´´
 
+### Options
+
+Passing options used to work like this.
+
+```ruby
+render_cell(:comment, @comment, layout: :fancy)
+```
+
+This still works with `#cell`. However, those options are now available via `#options`.
+
+```ruby
+def show
+  render layout: options[:layout]
+end
+```
+
 * template_engine
 * view_paths
 * passing options to call
