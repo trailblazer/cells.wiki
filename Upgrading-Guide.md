@@ -36,7 +36,7 @@ class SongCell < Cell::ViewModel
   def details
     render
   end
-´´´
+```
 
 ### Options
 
