@@ -11,7 +11,7 @@ class SongCell < Cell::ViewModel
 
 This also changes a few semantical things in your cell.
 
-### render_cell helper
+## render_cell helper
 
 The helper `#render_cell` got replaced with `#cell`.
 
@@ -21,7 +21,7 @@ cell(:song, Song.find(1), genre: "Heavy Metal")
 
 The first argument is a model to present, then a hash with additional parameters can be passed. It will return the cell instance. In a view, this will automatically call `#to_s`, which internally invokes the `#show` method.
 
-### Multiple public methods
+## Multiple public methods
 
 Often, people use one cell class with multiple public methods to render different views. If you don't want to render the `#show` method use `#call`.
 
@@ -38,7 +38,7 @@ class SongCell < Cell::ViewModel
   end
 ```
 
-### Options
+## Options
 
 Passing options used to work like this.
 
@@ -71,3 +71,17 @@ end
 * view_paths
 
 * Caching, blocks
+
+
+## Builders
+
+Builders are no longer executed in the controller context. They also now receive the exact `args` list that was passed into `#cell`.
+
+If you need controller data for your builders, push that into the options hash.
+
+```ruby
+class SongCell < Cell::ViewModel
+  build do |model, options|
+    HitCell if model.is_a? Hit
+  end
+```
