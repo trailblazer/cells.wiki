@@ -2,7 +2,7 @@ h2. General errors
 
 h3. I get the error: 'uninitialized constant ShoppingCartCell' when accessing a page with @render_cell@ call.
 
-Ensure you have put 'cells' under 'app' directory, and 'first_cell.rb' in: '/app/cells'
+Ensure you have put 'cells' under 'app' directory, and 'shopping_cart_cell.rb' in: '/app/cells'
 
 h3. I get the error: 'application.rb:10:in `<module:Cells>': uninitialized constant Cells::Rails::Application (NameError)' when trying to generate a new cell '$ rails generate cell cart show -e haml'.
 
