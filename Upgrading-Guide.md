@@ -1,5 +1,10 @@
 # 3.x to 4.0
 
+## Template engine
+
+You have to pick and install one (or multiple) template engines for your application. This will usually end in adding `gem "cells-haml" to your `Gemfile`. [Learn more](https://github.com/apotonick/cells#prerequisites).
+
+## Architecture
 The old dialect `Cell::Base` and `Cell::Rails` got superceded by `Cell::ViewModel`. So, every cell should start like
 
 ```ruby
