@@ -19,6 +19,15 @@ Make sure to include the correct helper into your cell
 
 @include Sprockets::Helpers::RailsHelper@
 
+(Rails 4+) 
+Make sure to include into your cell
+
+@include  include Sprockets::Rails::Helper@
+@self.assets_prefix = Rails.application.config.assets.prefix@
+@self.assets_environment = Rails.application.assets@
+@self.digest_assets = Rails.application.config.assets[:digest]@
+
+More information in "This Issue":https://github.com/apotonick/cells/issues/214
 
 h3. I get `ActionView::Template::Error: Missing host to link to!` when using a @*_url@ helper.
 
