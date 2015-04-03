@@ -5,6 +5,7 @@
 * Make sure asset pipeline works
 * Support for cells in engines
 * HTML escaping for properties
+* Named route helpers in rspec-cells: https://github.com/apotonick/cells/issues/269
 
 # Conceptual
 
