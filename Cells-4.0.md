@@ -1,0 +1,15 @@
+# TODO
+
+* Discuss/fix asset path problems: https://github.com/apotonick/cells/issues/266#issuecomment-76947256
+* test all edge cases in HAML and SLIM (form_for, etc.), too (make sure they're tested in core as well)
+* Make sure asset pipeline works
+* Support for cells in engines
+* HTML escaping for properties
+
+# Conceptual
+
+
+* No ActionController dependency anymore. If needed, it will be injected via options.
+* ActionView replacement with tilt. Minimal implementation with minimalistic layout finder.
+* Automatic creation of Twins in line with Representable/Roar/Reform.
+* Remove `Cell::Rails|Rack|Base`.
