@@ -1,7 +1,7 @@
 # TODO
 
 * Discuss/fix asset path problems: https://github.com/apotonick/cells/issues/266#issuecomment-76947256
-* test all edge cases in HAML and SLIM (form_for, etc.), too (make sure they're tested in core as well) https://github.com/apotonick/cells/issues/265
+* test all edge cases in HAML and SLIM (form_for, etc.), too (make sure they're tested in core as well) https://github.com/apotonick/cells/issues/265 https://github.com/apotonick/cells/issues/247
 * Make sure asset pipeline works
 * Support for cells in engines
 * HTML escaping for properties
