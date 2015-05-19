@@ -7,7 +7,7 @@
 * Support for cells in engines
 * HTML escaping for properties
 * Named route helpers in rspec-cells: https://github.com/apotonick/cells/issues/269
-
+* mounting cell to a route directly (without controller dependency)
 
 # Conceptual
 
