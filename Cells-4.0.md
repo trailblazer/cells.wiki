@@ -1,5 +1,6 @@
 # TODO
 
+* ::namespace MyEngine, the same that we have in Reform + Trailblazer
 * Allow all files and assets in same directory (selectport).
 * Discuss/fix asset path problems: https://github.com/apotonick/cells/issues/266#issuecomment-76947256
 * test all edge cases in HAML and SLIM (form_for, etc.), too (make sure they're tested in core as well) https://github.com/apotonick/cells/issues/265 https://github.com/apotonick/cells/issues/247
