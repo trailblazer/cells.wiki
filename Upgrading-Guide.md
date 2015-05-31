@@ -90,3 +90,17 @@ class SongCell < Cell::ViewModel
     HitCell if model.is_a? Hit
   end
 ```
+
+## Asset Pipeline
+
+The old configuration in `application.rb` looks like this.
+
+```ruby
+config.cells.with_assets = ["comment"] # references Comment::Cell.
+```
+
+This becomes a fully qualified underscore constant name.
+
+```ruby
+config.cells.with_assets = ["comment/cell"] # references Comment::Cell.
+```
