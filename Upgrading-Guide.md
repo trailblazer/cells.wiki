@@ -104,3 +104,5 @@ This becomes a fully qualified underscore constant name.
 ```ruby
 config.cells.with_assets = ["comment/cell"] # references Comment::Cell.
 ```
+
+Also, assets like `comment.js` do no longer have their own directory but all sit in the cell's `views` directory.
