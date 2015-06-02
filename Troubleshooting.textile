@@ -22,7 +22,7 @@ Make sure to include the correct helper into your cell
 (Rails 4+) 
 Make sure to include into your cell
 
-@include  include Sprockets::Rails::Helper@
+@include Sprockets::Rails::Helper@
 @self.assets_prefix = Rails.application.config.assets.prefix@
 @self.assets_environment = Rails.application.assets@
 @self.digest_assets = Rails.application.config.assets[:digest]@
