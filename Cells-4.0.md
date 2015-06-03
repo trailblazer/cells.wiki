@@ -4,6 +4,7 @@
 * Allow all files and assets in same directory (selectport).
 * Discuss/fix asset path problems: https://github.com/apotonick/cells/issues/266#issuecomment-76947256
 * HTML escaping for properties
+* XSS attack protection? http://stackoverflow.com/questions/941594/understand-rails-authenticity-token/26895980#26895980
 
 ## Done
 
