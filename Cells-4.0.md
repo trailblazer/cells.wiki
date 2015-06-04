@@ -1,5 +1,6 @@
 # TODO
 
+* Cell::build as only public with constant, then ::cell_for with constantize. 
 * ::namespace MyEngine, the same that we have in Reform + Trailblazer
 * Allow all files and assets in same directory (selectport).
 * Discuss/fix asset path problems: https://github.com/apotonick/cells/issues/266#issuecomment-76947256
