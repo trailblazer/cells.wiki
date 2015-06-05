@@ -31,7 +31,7 @@ The first argument is a model to present, then a hash with additional parameters
 Often, people use one cell class with multiple public methods to render different views. If you don't want to render the `#show` method use `#call`.
 
 ```ruby
-cell(:song, Song.find(1)).call(:details)
+cell(:song, Song.find(1)).(:details)
 ```
 
 Of course, this assumes you have a method `#details`.
@@ -72,11 +72,6 @@ def show(layout=default)
   render layout: layout
 end
 ```
-* template_engine
-* view_paths
-
-* Caching, blocks
-
 
 ## Builders
 
