@@ -79,12 +79,16 @@ Because the second parameter in the cell helper is to determine the model being 
 cell(:comment, @comment, comment: comment).call(:show)
 ```
 
+In the cell method instantiate your variables from the options passed 
+
 ```ruby
 def show
   @comment = options[:comment]
   render
 end
 ```
+
+Now you can call your object as an instance variable in the cell view. 
 
 ```haml
 = @comment.content
