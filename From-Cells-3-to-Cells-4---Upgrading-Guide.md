@@ -51,13 +51,31 @@ Passing options used to work like this.
 render_cell(:comment, @comment, layout: :fancy)
 ```
 
-This still works with `#cell`. However, those options are now available via `#options`.
+This still works with `#cell`.
+
+```ruby
+cell(:comment, @comment, layout: :fancy)
+```
+However, those options are now available via `#options`.
 
 ```ruby
 def show
-  render layout: options[:layout]
+  @layout = options[:layout]
+
+  render 
 end
 ```
+
+You can also do that in the initializer.
+
+```ruby
+def initialize(model, options)
+  @layout = options[:layout]
+  super
+end
+```
+
+Don't you forget to call `super` here!
 
 You can still pass options to the method directly, this works as follows.
 
@@ -73,26 +91,8 @@ def show(layout=default)
 end
 ```
 
-Because the second parameter in the cell helper is to determine the model being used, you still need to instantiate your instance variables using the options hash, similar to how args was handled in v3.0.
+The second parameter to `cell` is available via `#model`.
 
-```ruby
-cell(:comment, @comment, comment: comment).call(:show)
-```
-
-In the cell method instantiate your variables from the options passed 
-
-```ruby
-def show
-  @comment = options[:comment]
-  render
-end
-```
-
-Now you can call your object as an instance variable in the cell view. 
-
-```haml
-= @comment.content
-```
 
 ## Builders
 
