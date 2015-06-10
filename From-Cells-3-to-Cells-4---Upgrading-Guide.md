@@ -73,6 +73,23 @@ def show(layout=default)
 end
 ```
 
+Because the second parameter in the cell helper is to determine the model being used, you still need to instantiate your instance variables using the options hash, similar to how args was handled in v3.0.
+
+```ruby
+cell(:comment, @comment, comment: comment).call(:show)
+```
+
+```ruby
+def show
+  @comment = options[:comment]
+  render
+end
+```
+
+```haml
+= @comment.content
+```
+
 ## Builders
 
 Builders are no longer executed in the controller context. They also now receive the exact `args` list that was passed into `#cell`.
