@@ -1,3 +1,8 @@
+# Ideas
+
+* Allow `cell :comment, collection: [..], layout: ..` as a `:collection` state? That could also help caching the collection?
+
+
 # TODO
 
 * Cell::build as only public with constant, then ::cell_for with constantize. 
