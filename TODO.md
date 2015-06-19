@@ -1,1 +1,0 @@
-* [3.11] Allow bundling JS and CSS into the `app/cells/comment` directory. These files can then be pushed into the asset pipeline. This will also allow testing cells in the browser in isolation, where just the cell is displayed (and the application layout that loads the respective dependencies). Goes hand in hand with trailblazer's optional file layout.
