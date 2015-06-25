@@ -141,8 +141,8 @@ class ApplicationCell < Cell::ViewModel
   # if you need more.
 
   # If you want to access controller methods from your cell, you can hook that up like this
-  delegate :user_session, :controller_name, :flash, to: :parent_controller
-  helper_method :user_session
+  delegate :current_user, :controller_name, :flash, to: :parent_controller
+  helper_method :current_user
   helper_method :controller_name
   helper_method :flash
   
