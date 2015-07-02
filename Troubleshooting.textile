@@ -113,6 +113,7 @@ h3. I get the error message "NoMethodError (undefined method `dom_class' for #My
 
 You need to add some additional methods to help out form_for
 
+<pre><code>
     def dom_class(record, prefix = nil)
       ActionView::RecordIdentifier.dom_class(record, prefix)
     end
@@ -120,3 +121,4 @@ You need to add some additional methods to help out form_for
     def dom_id(record, prefix = nil)
       ActionView::RecordIdentifier.dom_id(record, prefix)
     end
+</code></pre>
