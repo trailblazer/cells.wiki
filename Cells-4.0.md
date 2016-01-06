@@ -1,7 +1,7 @@
 # 4.1
 
 * Extract `Layout` and make internal layouts optional (`render layout: :default`).
-* Make `::builder` optional. Deprecate!
+* Deprecation warning for removed builder.
 * Introduce `Compiled` as discussed with @timoschilling.
 * Allow `collection: ary, layout: Cell::Layout` where a generic context object is automatically passed to the layout cell.
 * Allow `cell :comment, layout: Cell::Layout` where a generic context object is automatically passed to the layout cell.
@@ -22,6 +22,7 @@
 
 ## Done
 
+* Make `::builder` optional
 * mounting cell to a route directly (without controller dependency)
 * Make sure asset pipeline works
 * self-contained (with JS and CSS) has to work, too!!!
