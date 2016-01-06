@@ -1,3 +1,8 @@
+# 4.1
+
+* Extract `Layout` and make internal layouts optional (`render layout: :default`).
+* Introduce `Compiled` as discussed with @timoschilling.
+
 # Ideas
 
 * Allow `cell :comment, collection: [..], layout: ..` as a `:collection` state? That could also help caching the collection?
