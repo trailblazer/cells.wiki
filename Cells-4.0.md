@@ -2,6 +2,8 @@
 
 * Extract `Layout` and make internal layouts optional (`render layout: :default`).
 * Introduce `Compiled` as discussed with @timoschilling.
+* Allow `collection: ary, layout: Cell::Layout` where a generic context object is automatically passed to the layout cell.
+* Allow `cell :comment, layout: Cell::Layout` where a generic context object is automatically passed to the layout cell.
 
 # Ideas
 
