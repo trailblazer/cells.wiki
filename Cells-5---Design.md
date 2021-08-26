@@ -44,3 +44,19 @@ We need to be able to configure the layout at call-time, too (or only there). Ot
 cell = Cell.new(layout: ..) # happens in cell(...)
 cell.(we need layout here) # happens in {render cell()}
 ```
+
+## Ad-hoc views
+
+Currently, when you want to evaluate a ERB view passed as a string, this is how it's done (and it sucks).
+
+```ruby
+class Final < Cell::ViewModel
+      def show(html:, **locals)
+        render view: html, locals: {**locals}
+      end
+
+      def find_template(view:, **, &block)
+        template = Tilt::ERBTemplate.new { view }
+      end
+    end
+```
