@@ -19,6 +19,16 @@ Current way
 Cell.new(..., layout: Layout::Cell)
 ```
 
+People have to override `Controller#cell`.
+
+```ruby
+
+  def cell(cell_class, model, options={})
+    super(cell_class, model, options.merge(layout: Layout::Cell::Authentication)) # FIXME: this interface sucks.
+  end # FIXME
+```
+
+
 We need to be able to configure the layout at call-time, too (or only there). Otherwise, it's very clumsy to add a controller-wide layout.
 
 ```ruby
