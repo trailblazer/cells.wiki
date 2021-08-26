@@ -1,3 +1,16 @@
+# Questions
+
+## Cell instance
+
+Do we really need the cell *instance*? I envision the public API to be `cell(...)` and that's it.
+Is anyone using cell instances and passing down the cells in nested setups, eg
+
+```ruby
+Email: <%= user_cell.email %>
+```
+
+# Design
+
 ## Layout
 
 Current way
