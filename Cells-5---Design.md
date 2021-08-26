@@ -1,5 +1,14 @@
 # Questions
 
+## Layout class method
+
+Is anyone using `Cell::layout` to set a cell-wide layout?
+
+```ruby
+class Cell::Form < Trailblazer::Cell
+  layout :bla
+```
+
 ## Cell instance
 
 Do we really need the cell *instance*? I envision the public API to be `cell(...)` and that's it.
