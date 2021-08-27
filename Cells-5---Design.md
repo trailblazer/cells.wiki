@@ -72,3 +72,12 @@ def render_layout(name, options, content)
         super(name, options, content)
       end
 ```
+
+### Return values
+
+After rendering a cell, it would be cool to have some result/return object or at least an array with public content? (not sure how to do it)
+
+```ruby
+html = cell.(:show, snippet: snippet_name, path: @path)
+          headers = cell.instance_variable_get(:@headers)
+```
