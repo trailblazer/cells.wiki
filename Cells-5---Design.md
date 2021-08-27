@@ -60,3 +60,15 @@ class Final < Cell::ViewModel
       end
     end
 ```
+
+### Hook to customize final rendering
+
+When you want to parse a rendered *markdown* view into HTML.
+
+```ruby
+def render_layout(name, options, content)
+        content = Kramdown::Document.new(content).to_html
+
+        super(name, options, content)
+      end
+```
